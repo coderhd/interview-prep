@@ -1,0 +1,33 @@
+{
+	"name": "@interview-prep/agent",
+	"version": "1.0.0",
+	"description": "Multi-Agent Interview Buddy core engine and protocol layer",
+	"type": "module",
+	"main": "dist/index.js",
+	"types": "dist/index.d.ts",
+	"scripts": {
+		"build": "tsc",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run",
+		"test:watch": "vitest"
+	},
+	"keywords": [
+		"multi-agent",
+		"a2a",
+		"a2ui",
+		"agui",
+		"knowledge-graph",
+		"interview-prep"
+	],
+	"author": "",
+	"license": "MIT",
+	"dependencies": {
+		"zod": "^3.24.2"
+	},
+	"devDependencies": {
+		"@types/node": "^22.13.9",
+		"tsx": "^4.19.3",
+		"typescript": "^5.8.2",
+		"vitest": "^3.0.7"
+	}
+}

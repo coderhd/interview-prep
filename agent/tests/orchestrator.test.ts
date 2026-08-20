@@ -2,7 +2,7 @@ import { describe, it, expect, beforeEach, afterEach } from 'vitest'
 import * as fs from 'node:fs/promises'
 import * as path from 'node:path'
 import * as os from 'node:os'
-import { MasterInterviewOrchestrator } from '../src/orchestrator/master-orchestrator.js'
+import { MasterInterviewOrchestrator, type QuizEvaluationResult } from '../src/orchestrator/master-orchestrator.js'
 import type { GitHubProfileDataInput } from '../src/skills/github-analyzer.skill.js'
 import type { A2UIEvent } from '../src/protocols/a2ui-protocol.js'
 
@@ -173,23 +173,27 @@ describe('MasterInterviewOrchestrator & Multi-Agent Engine', () => {
 		// 1. Submit Frontend Quiz (React Fiber)
 		const feRes = await orchestrator.submitQuizAnswer('quiz-fe-fiber-1', 'opt-b')
 		expect(feRes.status).toBe('evaluated')
-		expect((feRes.data as any).isCorrect).toBe(true)
-		expect((feRes.data as any).score).toBe(100)
+		const feData = feRes.data as QuizEvaluationResult
+		expect(feData.isCorrect).toBe(true)
+		expect(feData.score).toBe(100)
 
 		// 2. Submit Backend Quiz (Node.js Event Loop)
 		const beRes = await orchestrator.submitQuizAnswer('quiz-be-eventloop-1', 'opt-b')
 		expect(beRes.status).toBe('evaluated')
-		expect((beRes.data as any).isCorrect).toBe(true)
+		const beData = beRes.data as QuizEvaluationResult
+		expect(beData.isCorrect).toBe(true)
 
 		// 3. Submit AI Quiz (Streaming SSE)
 		const aiRes = await orchestrator.submitQuizAnswer('quiz-ai-streaming-1', 'opt-b')
 		expect(aiRes.status).toBe('evaluated')
-		expect((aiRes.data as any).isCorrect).toBe(true)
+		const aiData = aiRes.data as QuizEvaluationResult
+		expect(aiData.isCorrect).toBe(true)
 
 		// 4. Submit Architecture Quiz (CRDT)
 		const archRes = await orchestrator.submitQuizAnswer('quiz-arch-crdt-1', 'opt-b')
 		expect(archRes.status).toBe('evaluated')
-		expect((archRes.data as any).isCorrect).toBe(true)
+		const archData = archRes.data as QuizEvaluationResult
+		expect(archData.isCorrect).toBe(true)
 
 		// Verify Knowledge Graph updates
 		const reactNode = orchestrator.knowledgeGraph.getNode('skill-react')

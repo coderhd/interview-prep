@@ -1,7 +1,7 @@
 import * as readline from 'node:readline/promises'
 import { stdin as input, stdout as output } from 'node:process'
 import * as path from 'node:path'
-import { MasterInterviewOrchestrator } from './orchestrator/master-orchestrator.js'
+import { MasterInterviewOrchestrator, type QuizEvaluationResult } from './orchestrator/master-orchestrator.js'
 import type { GitHubProfileDataInput } from './skills/github-analyzer.skill.js'
 
 const SAMPLE_RESUME_TEXT = `
@@ -107,15 +107,16 @@ async function runEndToEndSimulation(orchestrator: MasterInterviewOrchestrator, 
 
 	for (const [domain, domainQuizzes] of Object.entries(quizzes)) {
 		console.log(`\n   🔹 Probing Domain: [${domain}]`)
-		for (const q of (domainQuizzes as any[]).slice(0, 1)) {
-			const correctOption = q.options.find((opt: any) => opt.isCorrect)
-			const res = await orchestrator.submitQuizAnswer(q.questionId, correctOption ? correctOption.id : q.options[0].id)
+		for (const q of domainQuizzes.slice(0, 1)) {
+			const correctOption = q.options.find(opt => opt.isCorrect)
+			const res = await orchestrator.submitQuizAnswer(q.questionId, correctOption ? correctOption.id : q.options[0]?.id ?? '')
 			totalAnswered++
-			if (res.data && (res.data as any).isCorrect) {
+			const evalData = res.data as QuizEvaluationResult | undefined
+			if (evalData?.isCorrect) {
 				totalCorrect++
 			}
 			console.log(`      • Quiz: "${q.question.slice(0, 60)}..."`)
-			console.log(`        Result: ${res.data && (res.data as any).isCorrect ? '✅ 100/100 (CORRECT)' : '❌ REVIEW'}`)
+			console.log(`        Result: ${evalData?.isCorrect ? '✅ 100/100 (CORRECT)' : '❌ REVIEW'}`)
 		}
 	}
 
@@ -201,10 +202,10 @@ export async function main(): Promise<void> {
 			console.log('\n--- Interactive Diagnostic Quiz ---')
 			await orchestrator.ingestCandidateProfile(SAMPLE_RESUME_TEXT)
 			const quizzes = await orchestrator.getDiagnosticQuizzes()
-			const feQuizzes = quizzes['domain-frontend'] as any[]
+			const feQuizzes = quizzes['domain-frontend']
 
 			if (feQuizzes && feQuizzes.length > 0) {
-				const q = feQuizzes[0]
+				const q = feQuizzes[0]!
 				console.log(`\nQuestion: ${q.question}\n`)
 				for (const opt of q.options) {
 					console.log(`  [${opt.id}] ${opt.text}`)
@@ -212,8 +213,9 @@ export async function main(): Promise<void> {
 
 				const ans = (await rl.question('\nYour choice (e.g. opt-b): ')).trim()
 				const evalRes = await orchestrator.submitQuizAnswer(q.questionId, ans)
-				console.log(`\nResult: ${(evalRes.data as any).isCorrect ? '✅ CORRECT' : '❌ INCORRECT'}`)
-				console.log(`Explanation: ${(evalRes.data as any).explanation}`)
+				const evalData = evalRes.data as QuizEvaluationResult | undefined
+				console.log(`\nResult: ${evalData?.isCorrect ? '✅ CORRECT' : '❌ INCORRECT'}`)
+				console.log(`Explanation: ${evalData?.explanation ?? ''}`)
 			}
 		} else if (choice === '3') {
 			const targetDir = path.resolve(process.cwd(), 'output-vault')

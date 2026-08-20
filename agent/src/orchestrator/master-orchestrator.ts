@@ -6,13 +6,21 @@ import {
 	A2UIStream,
 	createProgressTimelineComponent,
 	type ProgressTimelineProps,
-	type RadarChartProps
+	type RadarChartProps,
+	type QuizCardProps
 } from '../protocols/a2ui-protocol.js'
 import {
 	AGUIEventLoop,
 	type AGUIEventResult,
 	type SubmitProfilePayload
 } from '../protocols/agui-protocol.js'
+
+export interface QuizEvaluationResult {
+	isCorrect: boolean
+	score: number
+	explanation: string
+	skillId: string
+}
 import { SessionMemoryStore } from '../memory/memory-store.js'
 import {
 	KnowledgeGraph,
@@ -302,7 +310,7 @@ export class MasterInterviewOrchestrator {
 		}
 	}
 
-	public async getDiagnosticQuizzes(): Promise<Record<string, unknown[]>> {
+	public async getDiagnosticQuizzes(): Promise<Record<string, QuizCardProps[]>> {
 		const frontendQuizzes = this.frontendAgent.getDiagnosticQuizzes()
 		const backendQuizzes = this.backendAgent.getDiagnosticQuizzes()
 		const aiQuizzes = this.aiAgent.getDiagnosticQuizzes()

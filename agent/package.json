@@ -9,7 +9,9 @@
 		"build": "tsc",
 		"typecheck": "tsc --noEmit",
 		"test": "vitest run",
-		"test:watch": "vitest"
+		"test:watch": "vitest",
+		"cli": "node dist/src/cli.js",
+		"cli:demo": "node dist/src/cli.js --demo"
 	},
 	"keywords": [
 		"multi-agent",

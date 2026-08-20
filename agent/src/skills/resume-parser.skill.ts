@@ -200,7 +200,19 @@ export class ResumeParserSkill {
 			email: obj['email'] as string | undefined,
 			phone: obj['phone'] as string | undefined,
 			summary: obj['summary'] as string | undefined,
-			skills: Array.isArray(obj['skills']) ? (obj['skills'] as ResumeSkill[]) : [],
+			skills: Array.isArray(obj['skills'])
+				? obj['skills'].map((s: unknown) => {
+					if (typeof s === 'string') {
+						const mapped = KNOWN_SKILL_MAP[s.toLowerCase()]
+						return {
+							name: mapped?.canonical ?? s,
+							category: mapped?.category ?? 'General',
+							level: 'proficient' as const
+						}
+					}
+					return s as ResumeSkill
+				})
+				: [],
 			projects: Array.isArray(obj['projects']) ? (obj['projects'] as ResumeProject[]) : [],
 			experience: Array.isArray(obj['experience']) ? (obj['experience'] as ResumeExperience[]) : [],
 			education: Array.isArray(obj['education']) ? (obj['education'] as ResumeEducation[]) : [],

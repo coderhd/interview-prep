@@ -94,15 +94,15 @@ Use this checklist to track your preparation across all 39 skills.
 
 | Status | Guide | Priority Tier | Target Focus | Core Topics |
 | :---: | :--- | :---: | :--- | :--- |
-| [ ] | [01-openai-apis.md](03-ai-llm-integration/01-openai-apis.md) | `Tier 2` | AI / Full Stack | Chat completions, token mechanics, temperature/top-p, rate limit backoff |
-| [ ] | [02-gemini.md](03-ai-llm-integration/02-gemini.md) | `Tier 2` | AI / Full Stack | Multimodal tokens, 1M+ context window, Flash vs Pro latency/cost trade-offs |
-| [ ] | [03-groq-ollama.md](03-ai-llm-integration/03-groq-ollama.md) | `Tier 3` | AI / Full Stack | LPUs, local GGUF quantization (Q4_K_M vs Q8), Ollama API orchestration |
-| [ ] | [04-vercel-ai-sdk.md](03-ai-llm-integration/04-vercel-ai-sdk.md) | `Tier 2` | AI / Senior FE | Core vs UI vs RSC layers, `streamText`, `generateObject`, Generative UI |
-| [ ] | [05-streaming-sse.md](03-ai-llm-integration/05-streaming-sse.md) | `Tier 2` | AI / Senior FE | SSE protocol, chunk framing, HTTP/2 multiplexing, `ReadableStream` loops |
-| [ ] | [06-structured-outputs.md](03-ai-llm-integration/06-structured-outputs.md) | `Tier 2` | AI / Full Stack | Constrained grammar decoding, JSON Schema validation, zero drift guarantee |
-| [ ] | [07-function-calling.md](03-ai-llm-integration/07-function-calling.md) | `Tier 2` | AI / Full Stack | Tool schemas, multi-step execution loops, error recovery, injection defense |
-| [ ] | [08-zod-schemas.md](03-ai-llm-integration/08-zod-schemas.md) | `Tier 2` | Senior FE / FS | Runtime parsing, refinements, transforms, type inference (`z.infer`), OpenAPI |
-| [ ] | [09-prompt-optimization.md](03-ai-llm-integration/09-prompt-optimization.md) | `Tier 3` | AI Engineering | Few-shot exemplars, Chain-of-Thought (CoT), system hardening, compression |
+| [x] | [01-openai-apis.md](03-ai-llm-integration/01-openai-apis.md) | `Tier 2` | AI / Full Stack | Chat completions, token mechanics, temperature/top-p, rate limit backoff |
+| [x] | [02-gemini.md](03-ai-llm-integration/02-gemini.md) | `Tier 2` | AI / Full Stack | Multimodal tokens, 1M+ context window, Flash vs Pro latency/cost trade-offs |
+| [x] | [03-groq-ollama.md](03-ai-llm-integration/03-groq-ollama.md) | `Tier 3` | AI / Full Stack | LPUs, local GGUF quantization (Q4_K_M vs Q8), Ollama API orchestration |
+| [x] | [04-vercel-ai-sdk.md](03-ai-llm-integration/04-vercel-ai-sdk.md) | `Tier 2` | AI / Senior FE | Core vs UI vs RSC layers, `streamText`, `generateObject`, Generative UI |
+| [x] | [05-streaming-sse.md](03-ai-llm-integration/05-streaming-sse.md) | `Tier 2` | AI / Senior FE | SSE protocol, chunk framing, HTTP/2 multiplexing, `ReadableStream` loops |
+| [x] | [06-structured-outputs.md](03-ai-llm-integration/06-structured-outputs.md) | `Tier 2` | AI / Full Stack | Constrained grammar decoding, JSON Schema validation, zero drift guarantee |
+| [x] | [07-function-calling.md](03-ai-llm-integration/07-function-calling.md) | `Tier 2` | AI / Full Stack | Tool schemas, multi-step execution loops, error recovery, injection defense |
+| [x] | [08-zod-schemas.md](03-ai-llm-integration/08-zod-schemas.md) | `Tier 2` | Senior FE / FS | Runtime parsing, refinements, transforms, type inference (`z.infer`), OpenAPI |
+| [x] | [09-prompt-optimization.md](03-ai-llm-integration/09-prompt-optimization.md) | `Tier 3` | AI Engineering | Few-shot exemplars, Chain-of-Thought (CoT), system hardening, compression |
 
 ### Domain 4: Engineering Tools, Testing & Quality (`skills/04-tools-quality/`)
 

@@ -6,3 +6,11 @@ export * from './protocols/agui-protocol.js'
 // Memory
 export * from './memory/memory-store.js'
 export * from './memory/knowledge-graph.js'
+
+// Skills
+export * from './skills/resume-parser.skill.js'
+export * from './skills/github-analyzer.skill.js'
+export * from './skills/code-evaluator.skill.js'
+export * from './skills/rubric-grader.skill.js'
+export * from './skills/vault-generator.skill.js'
+

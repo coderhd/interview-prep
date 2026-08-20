@@ -108,23 +108,23 @@ Use this checklist to track your preparation across all 39 skills.
 
 | Status | Guide | Priority Tier | Target Focus | Core Topics |
 | :---: | :--- | :---: | :--- | :--- |
-| [ ] | [01-playwright.md](04-tools-quality/01-playwright.md) | `Tier 2` | QA / Senior FE | CDP architecture, auto-waiting, parallelization, trace viewer, visual regression |
-| [ ] | [02-jest-rtl.md](04-tools-quality/02-jest-rtl.md) | `Tier 1` | Senior FE / FS | jsdom boundaries, accessibility queries (`getByRole`), asynchronous `waitFor` |
-| [ ] | [03-storybook.md](04-tools-quality/03-storybook.md) | `Tier 3` | Senior FE | Component Driven Development (CDD), CSF3 format, interaction testing |
-| [ ] | [04-vite-webpack.md](04-tools-quality/04-vite-webpack.md) | `Tier 3` | Senior FE / Tooling | Native ESM dev server vs AST bundle graph, Rollup bundling, code splitting |
-| [ ] | [05-git-github.md](04-tools-quality/05-git-github.md) | `Tier 3` | All Roles | DAG commit graph, interactive rebase, cherry-pick, reflog recovery, conflicts |
-| [ ] | [06-cicd-pipelines.md](04-tools-quality/06-cicd-pipelines.md) | `Tier 3` | DevOps / FS | GitHub Actions, matrix builds, action caching, artifacts, branch protections |
-| [ ] | [07-eslint-prettier.md](04-tools-quality/07-eslint-prettier.md) | `Tier 3` | Senior FE / Tooling | Flat config architecture, AST lint rule authoring, Prettier format pipeline |
+| [x] | [01-playwright.md](04-tools-quality/01-playwright.md) | `Tier 2` | QA / Senior FE | CDP architecture, auto-waiting, parallelization, trace viewer, visual regression |
+| [x] | [02-jest-rtl.md](04-tools-quality/02-jest-rtl.md) | `Tier 1` | Senior FE / FS | jsdom boundaries, accessibility queries (`getByRole`), asynchronous `waitFor` |
+| [x] | [03-storybook.md](04-tools-quality/03-storybook.md) | `Tier 3` | Senior FE | Component Driven Development (CDD), CSF3 format, interaction testing |
+| [x] | [04-vite-webpack.md](04-vite-webpack.md) | `Tier 3` | Senior FE / Tooling | Native ESM dev server vs AST bundle graph, Rollup bundling, code splitting |
+| [x] | [05-git-github.md](04-tools-quality/05-git-github.md) | `Tier 3` | All Roles | DAG commit graph, interactive rebase, cherry-pick, reflog recovery, conflicts |
+| [x] | [06-cicd-pipelines.md](04-tools-quality/06-cicd-pipelines.md) | `Tier 3` | DevOps / FS | GitHub Actions, matrix builds, action caching, artifacts, branch protections |
+| [x] | [07-eslint-prettier.md](04-tools-quality/07-eslint-prettier.md) | `Tier 3` | Senior FE / Tooling | Flat config architecture, AST lint rule authoring, Prettier format pipeline |
 
 ### Domain 5: Core Engineering Architecture & System Focus (`skills/05-engineering-focus/`)
 
 | Status | Guide | Priority Tier | Target Focus | Core Topics |
 | :---: | :--- | :---: | :--- | :--- |
-| [ ] | [01-product-engineering.md](05-engineering-focus/01-product-engineering.md) | `Tier 3` | Senior FE / FS | Pragmatic trade-offs, A/B testing engines, feature flags, telemetry instrumentation |
-| [ ] | [02-local-first-sync.md](05-engineering-focus/02-local-first-sync.md) | `Tier 2` | Senior FE / FS | CRDT primitives (Yjs/Automerge), Last-Write-Wins (LWW), offline queues |
-| [ ] | [03-core-web-vitals.md](05-engineering-focus/03-core-web-vitals.md) | `Tier 1` | Senior FE | INP (Interaction to Next Paint), LCP sub-part breakdowns, CLS root causes |
-| [ ] | [04-solid-architecture.md](05-engineering-focus/04-solid-architecture.md) | `Tier 2` | Senior FE / FS | SOLID principles in TypeScript, clean architecture, dependency injection |
-| [ ] | [05-design-systems.md](05-engineering-focus/05-design-systems.md) | `Tier 1` | Senior FE | Multi-brand token hierarchies, headless primitives, semantic versioning |
+| [x] | [01-product-engineering.md](05-engineering-focus/01-product-engineering.md) | `Tier 3` | Senior FE / FS | Pragmatic trade-offs, A/B testing engines, feature flags, telemetry instrumentation |
+| [x] | [02-local-first-sync.md](05-engineering-focus/02-local-first-sync.md) | `Tier 2` | Senior FE / FS | CRDT primitives (Yjs/Automerge), Last-Write-Wins (LWW), offline queues |
+| [x] | [03-core-web-vitals.md](05-engineering-focus/03-core-web-vitals.md) | `Tier 1` | Senior FE | INP (Interaction to Next Paint), LCP sub-part breakdowns, CLS root causes |
+| [x] | [04-solid-architecture.md](05-engineering-focus/04-solid-architecture.md) | `Tier 2` | Senior FE / FS | SOLID principles in TypeScript, clean architecture, dependency injection |
+| [x] | [05-design-systems.md](05-engineering-focus/05-design-systems.md) | `Tier 1` | Senior FE | Multi-brand token hierarchies, headless primitives, semantic versioning |
 
 ---
 

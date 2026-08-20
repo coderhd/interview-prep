@@ -111,7 +111,7 @@ Use this checklist to track your preparation across all 39 skills.
 | [x] | [01-playwright.md](04-tools-quality/01-playwright.md) | `Tier 2` | QA / Senior FE | CDP architecture, auto-waiting, parallelization, trace viewer, visual regression |
 | [x] | [02-jest-rtl.md](04-tools-quality/02-jest-rtl.md) | `Tier 1` | Senior FE / FS | jsdom boundaries, accessibility queries (`getByRole`), asynchronous `waitFor` |
 | [x] | [03-storybook.md](04-tools-quality/03-storybook.md) | `Tier 3` | Senior FE | Component Driven Development (CDD), CSF3 format, interaction testing |
-| [x] | [04-vite-webpack.md](04-vite-webpack.md) | `Tier 3` | Senior FE / Tooling | Native ESM dev server vs AST bundle graph, Rollup bundling, code splitting |
+| [x] | [04-vite-webpack.md](04-tools-quality/04-vite-webpack.md) | `Tier 3` | Senior FE / Tooling | Native ESM dev server vs AST bundle graph, Rollup bundling, code splitting |
 | [x] | [05-git-github.md](04-tools-quality/05-git-github.md) | `Tier 3` | All Roles | DAG commit graph, interactive rebase, cherry-pick, reflog recovery, conflicts |
 | [x] | [06-cicd-pipelines.md](04-tools-quality/06-cicd-pipelines.md) | `Tier 3` | DevOps / FS | GitHub Actions, matrix builds, action caching, artifacts, branch protections |
 | [x] | [07-eslint-prettier.md](04-tools-quality/07-eslint-prettier.md) | `Tier 3` | Senior FE / Tooling | Flat config architecture, AST lint rule authoring, Prettier format pipeline |

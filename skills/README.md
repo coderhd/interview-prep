@@ -80,15 +80,15 @@ Use this checklist to track your preparation across all 39 skills.
 
 | Status | Guide | Priority Tier | Target Focus | Core Topics |
 | :---: | :--- | :---: | :--- | :--- |
-| [ ] | [01-nodejs-express.md](02-backend-cloud/01-nodejs-express.md) | `Tier 1` | Full Stack | Libuv event loop, microtask queues, stream backpressure, cluster IPC |
-| [ ] | [02-supabase.md](02-backend-cloud/02-supabase.md) | `Tier 3` | Full Stack | Postgres RLS, Realtime CDC (WAL), Edge Functions, Auth session handling |
-| [ ] | [03-firebase.md](02-backend-cloud/03-firebase.md) | `Tier 3` | Full Stack / Mobile | Firestore document modeling, offline synchronization, Security Rules, Auth tokens |
-| [ ] | [04-postgresql.md](02-backend-cloud/04-postgresql.md) | `Tier 1` | Full Stack | B-Tree & GIN indexing, MVCC, transaction isolation, PgBouncer pooling |
-| [ ] | [05-oracle-db.md](02-backend-cloud/05-oracle-db.md) | `Tier 3` | Enterprise FS | PL/SQL package optimization, execution plans, partitioning, enterprise ACID |
-| [ ] | [06-spring-boot.md](02-backend-cloud/06-spring-boot.md) | `Tier 3` | Enterprise FS | IoC container, Spring MVC pipeline, JPA dirty checking, distributed transactions |
-| [ ] | [07-rest-graphql.md](02-backend-cloud/07-rest-graphql.md) | `Tier 1` | Full Stack | Idempotency keys, cursor pagination, token bucket rate limiting, DataLoader N+1 |
-| [ ] | [08-docker.md](02-backend-cloud/08-docker.md) | `Tier 2` | Full Stack | Cgroups & namespaces, multi-stage build caching, distroless hardening |
-| [ ] | [09-gcp.md](02-backend-cloud/09-gcp.md) | `Tier 3` | Full Stack | Cloud Run autoscaling, Pub/Sub delivery, Cloud Storage signed URLs, IAM |
+| [x] | [01-nodejs-express.md](02-backend-cloud/01-nodejs-express.md) | `Tier 1` | Full Stack | Libuv event loop, microtask queues, stream backpressure, cluster IPC |
+| [x] | [02-supabase.md](02-backend-cloud/02-supabase.md) | `Tier 3` | Full Stack | Postgres RLS, Realtime CDC (WAL), Edge Functions, Auth session handling |
+| [x] | [03-firebase.md](02-backend-cloud/03-firebase.md) | `Tier 3` | Full Stack / Mobile | Firestore document modeling, offline synchronization, Security Rules, Auth tokens |
+| [x] | [04-postgresql.md](02-backend-cloud/04-postgresql.md) | `Tier 1` | Full Stack | B-Tree & GIN indexing, MVCC, transaction isolation, PgBouncer pooling |
+| [x] | [05-oracle-db.md](02-backend-cloud/05-oracle-db.md) | `Tier 3` | Enterprise FS | PL/SQL package optimization, execution plans, partitioning, enterprise ACID |
+| [x] | [06-spring-boot.md](02-backend-cloud/06-spring-boot.md) | `Tier 3` | Enterprise FS | IoC container, Spring MVC pipeline, JPA dirty checking, distributed transactions |
+| [x] | [07-rest-graphql.md](02-backend-cloud/07-rest-graphql.md) | `Tier 1` | Full Stack | Idempotency keys, cursor pagination, token bucket rate limiting, DataLoader N+1 |
+| [x] | [08-docker.md](02-backend-cloud/08-docker.md) | `Tier 2` | Full Stack | Cgroups & namespaces, multi-stage build caching, distroless hardening |
+| [x] | [09-gcp.md](02-backend-cloud/09-gcp.md) | `Tier 3` | Full Stack | Cloud Run autoscaling, Pub/Sub delivery, Cloud Storage signed URLs, IAM |
 
 ### Domain 3: AI & LLM Integration (`skills/03-ai-llm-integration/`)
 
